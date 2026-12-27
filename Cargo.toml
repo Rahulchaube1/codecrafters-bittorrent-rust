@@ -1,0 +1,19 @@
+[package]
+name = "codecrafters-bittorrent"
+version = "0.1.0"
+edition = "2021"
+description = "A zero-dependency BitTorrent client (BEP 3, BEP 9, BEP 10) in pure Rust"
+
+[lib]
+name = "codecrafters_bittorrent"
+path = "src/lib.rs"
+
+[[bin]]
+name = "codecrafters-bittorrent"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
